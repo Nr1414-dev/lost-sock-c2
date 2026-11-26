@@ -1,0 +1,2 @@
+NO-GO — Audit Gate v2 belum jalan (kit check v1 + gate di submitter ronde 2 setelah fixer).
+Mock v1 C2 35,00% (2/8 call, keduanya SPLIT sebagai B), di bawah bar 75% — entry LOTRE per perintah Hadi 16:10 WIB.
